@@ -1,0 +1,18 @@
+{
+  "job_id": "dcmrrb4s3rfc73bfo3mg",
+  "backend": "ibm_kingston",
+  "qubit": 117,
+  "shots_per_circuit": 8000,
+  "programmed_idle_ns": [
+    20.0,
+    20.0
+  ],
+  "rotation_deg_per_interval": 60.0,
+  "skipped_readout_padding_ns": 1380.0000000000002,
+  "mid_circuit_instruction": "measure_2",
+  "commands_in_result_order": [
+    "C12",
+    "C23",
+    "C13"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "job_id": "dcmrmp9kg2os73eprobg",
+  "backend": "ibm_kingston",
+  "qubit": 117,
+  "shots_per_circuit": 8000,
+  "programmed_idle_ns": [
+    20.0,
+    20.0
+  ],
+  "commands_in_result_order": [
+    "C12",
+    "C23",
+    "C13",
+    "mS",
+    "TS"
+  ]
+}
